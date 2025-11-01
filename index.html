@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="demo"></p>
+<p id="result"></p>
+<h1 id="demo2"></h1>
+     <script>
+    var name = "Rooh Ali"
+    var x = 10;
+    var y = 20;
+    var status = true //boolean data type
+    var price = 99.99; //float data type
+    document.write("hello I am " + name)
+    document.write("<br>")
+    document.write("value of x is " + x) //concatenation
+    document.write("<br>")
+    document.write("value of status is " + status)
+    document.getElementById("demo").innerHTML = "the value of x is " + x;
+    document.getElementById("demo2").innerHTML = status;
+    document.getElementById("result").innerHTML = "the price is " + price;
+    var sum = x + y;
+    document.write("<br> the value of sum is " + sum);
+    document.getElementById("sum").innerHTML = "the sum of x and y is " + sum;
+    var a, b, c;
+    a = 5;
+    b = 10;
+    c = a + b;
+    document.write("<br> the value of c is " + c);
+</script>
+
+</html>
